@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(to right, #ff7e5f, #feb47b, rgb(234, 240, 179), #64edf7, #91eae4, cyan);
+  background-size: 5000%;
+  animation: gradientShift 5s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.main {
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(10px); 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 13px;
+  height: 285px;
+  
+}
+
+.input-screen {
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 5px;
+  height: 50px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 30px;
+}
+
+.input-buttons {
+  display: grid;
+  grid-template-columns: 125px 125px 125px 125px;
+  grid-template-rows: 40px 40px 40px 40px 40px 40px ;
+}
+
+.input {
+  background-color: transparent;
+  border: none;
+  padding: 3px;
+  border-radius: 5px;
+  margin: 5px;
+  transition: all 0.15s;
+}
+
+.input:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.input:active {
+  background: linear-gradient(90deg, transparent 10% , rgba(255, 255, 255, 0.535) );
+  animation: slide 6s at ease;
+  @keyframes slide {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
